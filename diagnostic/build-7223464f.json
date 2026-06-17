@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-06-17T15:17:41.370373+00:00",
+  "commit": "7223464f",
+  "diagnostic_logd": "diagnostic/build-7223464f.logd",
+  "diagnostic_logd_error": null,
+  "message_blocker": "encryptly pack timed out locally after upstream rebase; diagnostic bundle encrypted with openssl AES-256-CBC PBKDF2.",
+  "password": "28045a4849a7785501bd",
+  "decrypt_command": "openssl enc -d -aes-256-cbc -pbkdf2 -in diagnostic/build-7223464f.logd -out /tmp/build-7223464f.tar.gz -pass pass:28045a4849a7785501bd && mkdir -p /tmp/build-7223464f && tar -xzf /tmp/build-7223464f.tar.gz -C /tmp/build-7223464f",
+  "modules": [
+    {
+      "name": "protocol-validation-tests",
+      "status": "PASS",
+      "output": "isolated Rust harness: 26 passed; git diff --check: OK"
+    },
+    {
+      "name": "encryptly-preflight",
+      "status": "FAIL",
+      "output": "encryptly linux-x64 pack timed out after 20s with no .logd produced"
+    }
+  ],
+  "notes": "ServerPilot-generated encrypted diagnostic bundle. PR remains scoped to tests only."
+}
