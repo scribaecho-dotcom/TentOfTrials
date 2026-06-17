@@ -25,6 +25,9 @@ pub mod events;
 pub mod messages;
 pub mod serialize;
 pub mod validate;
+
+#[cfg(test)]
+mod validate_tests;
 pub mod codec;
 pub mod rpc;
 
